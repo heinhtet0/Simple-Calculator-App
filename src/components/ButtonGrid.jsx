@@ -1,7 +1,7 @@
 import Button from "./Button";
 
 const buttons = [
-  "sin", "cos", "tan", "⌫",
+  "sin", "cos", "tan", "AC",
   "x²", "C", "+/-", "%",
   "√", "(", ")", "÷",
   "7", "8", "9", "×",

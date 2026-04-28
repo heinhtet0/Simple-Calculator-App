@@ -210,14 +210,14 @@ body {
 
 /* 🌙 DARK MODE */
 .calculator.dark {
-  backgrounfadeIn {
-  from {
-    opacity: 0;
-    transform: scale(0.95);
-  }
-  to {
-    opacity: 1;
-    transform: scale(1
+  background: rgba(10, 14, 28, 0.95);
+  border-color: rgba(255, 255, 255, 0.12);
+}
+
+.calculator.dark .display {
+  background: rgba(255, 255, 255, 0.04);
+}
+
 .calculator.dark .top-bar button,
 .calculator.dark .clear-history,
 .calculator.dark .btn {
@@ -228,22 +228,21 @@ body {
   color: #f0f2ff;
 }
 
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
 @keyframes slideDown {
   from {
     opacity: 0;
     transform: translateY(-12px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
-
-/* 🎬 ANIMATION */
-@keyframes slideDown {
-  from {
-    opacity: 0;
-    transform: translateY(-10px);
   }
   to {
     opacity: 1;
