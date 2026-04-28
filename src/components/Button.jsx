@@ -1,6 +1,6 @@
 export default function Button({ value, onClick }) {
   const isOperator = ["÷", "×", "-", "+", "="].includes(value);
-  const isSpecial = ["C", "+/-", "%", "√", "(", ")", "x²", "⌫", "sin", "cos", "tan"].includes(value);
+  const isSpecial = ["C", "AC", "+/-", "%", "√", "(", ")", "x²", "⌫", "sin", "cos", "tan"].includes(value);
 
   return (
     <button

@@ -11,7 +11,15 @@ export default function Calculator() {
     const [dark, setDark] = useState(false);
 
 const handleClick = (value) => {
-    // CLEAR
+    // CLEAR ALL (AC)
+    if (value === "AC") {
+        setInput("");
+        setHistory("");
+        setHistoryList([]);
+        return;
+    }
+
+    // CLEAR (C)
     if (value === "C") {
         setInput("");
         setHistory("");
